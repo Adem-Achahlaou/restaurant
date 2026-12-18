@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dar El Mida — Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#accueil" class="brand">Dar El Mida</a>
+
+      <button
+        type="button"
+        id="menu-toggle"
+        class="hamburger"
+        aria-expanded="false"
+        aria-controls="main-nav"
+        aria-label="Ouvrir ou fermer le menu"
+      >
+        ☰
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#carte">Carte</a></li>
+          <li><a href="#a-propos">À propos</a></li>
+          <li><a href="#reservation">Réservation / Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Cuisine méditerranéenne &amp; de saison</p>
+        <h1>Des saveurs authentiques préparées chaque jour</h1>
+        <p>
+          Produits frais, recettes revisitées et accueil chaleureux au cœur de Tunis.
+        </p>
+        <div class="hero-actions">
+          <a href="#carte" class="btn btn-primary">Découvrir la carte</a>
+          <a href="#reservation" class="btn btn-outline">Réserver une table</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="carte" class="section container">
+      <div class="section-heading">
+        <h2>Carte des plats</h2>
+        <p>Passez le curseur sur une carte pour mettre le plat en valeur.</p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="dish-card">
+          <img
+            src="Couscous Royal.webp"
+            alt="Assiette de couscous royal traditionnel"
+          >
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Couscous Royal</h3>
+              <span class="price">29 TND</span>
+            </div>
+            <p>Semoule fine, légumes fondants, bouillon épicé, agneau et merguez grillées.</p>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <img
+            src="Daurade Grillée.webp"
+            alt="Filet de daurade grillée au citron"
+          >
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Daurade Grillée</h3>
+              <span class="price">34 TND</span>
+            </div>
+            <p>Filet grillé minute, huile d'olive extra vierge, citron confit et pommes rôties.</p>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <img
+            src="Gratin de Fruits de Mer.webp"
+            alt="Gratin de fruits de mer doré au four"
+          >
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Gratin de Fruits de Mer</h3>
+              <span class="price">32 TND</span>
+            </div>
+            <p>Crevettes, calamars, béchamel légère aux herbes et chapelure croustillante.</p>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <img
+            src="Mezze Végétarien.webp"
+            alt="Assortiment de mezze végétariens"
+          >
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Mezze Végétarien</h3>
+              <span class="price">19 TND</span>
+            </div>
+            <p>Houmous maison, caviar d'aubergine fumé, salade grillée et pain chaud.</p>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <img
+            src="Tajine d'Agneau.webp"
+            alt="Tajine d'agneau mijoté aux amandes"
+          >
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Tajine d'Agneau</h3>
+              <span class="price">31 TND</span>
+            </div>
+            <p>Épaule mijotée lentement, abricots fondants, amandes grillées et cumin.</p>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <img
+            src="Fondant Chocolat.webp"
+            alt="Fondant au chocolat et glace vanille"
+          >
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Fondant Chocolat</h3>
+              <span class="price">13 TND</span>
+            </div>
+            <p>Cœur coulant au chocolat noir 70 %, boule de glace vanille et éclats de noisette.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="a-propos" class="about-band">
+      <div class="container about-grid">
+        <div>
+          <h2>À propos</h2>
+          <p>
+            Chez <strong>Dar El Mida</strong>, chaque assiette raconte une histoire de partage.
+            Nous collaborons avec des maraîchers et pêcheurs locaux pour garantir des ingrédients
+            de qualité tout au long de l'année.
+          </p>
+        </div>
+        <div class="about-highlights">
+          <article class="highlight">
+            <strong>100 % Frais</strong>
+            <span>Préparations maison chaque matin</span>
+          </article>
+          <article class="highlight">
+            <strong>Salle &amp; Terrasse</strong>
+            <span>Ambiance conviviale en famille ou entre amis</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reservation" class="section container">
+      <div class="section-heading">
+        <h2>Réservation / Contact</h2>
+        <p>Réservez votre table en ligne ou contactez-nous directement.</p>
+      </div>
+
+      <div class="reservation-layout">
+        <form id="reservation-form" class="reservation-form" novalidate>
+          <div class="field">
+            <label for="res-name">Nom complet</label>
+            <input type="text" id="res-name" name="name" placeholder="Ex. : Amira Ben Ali" required>
+            <small class="field-error" id="name-error"></small>
+          </div>
+
+          <div class="field">
+            <label for="res-date">Date souhaitée</label>
+            <input type="date" id="res-date" name="date" required>
+            <small class="field-error" id="date-error"></small>
+          </div>
+
+          <div class="field">
+            <label for="res-guests">Nombre de personnes</label>
+            <input type="number" id="res-guests" name="guests" min="1" max="20" value="2" required>
+            <small class="field-error" id="guests-error"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Confirmer la réservation</button>
+          <p id="reservation-feedback" class="feedback" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="contact-card">
+          <h3>Infos pratiques</h3>
+          <p><strong>Adresse :</strong> 14 Avenue Habib Bourguiba, Tunis</p>
+          <p><strong>Téléphone :</strong> +216 71 234 567</p>
+          <p><strong>E-mail :</strong> contact@darelmida.tn</p>
+          <p><strong>Horaires :</strong> Mardi – Dimanche, 12h00 – 23h00</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Dar El Mida</strong>
+        <p>14 Avenue Habib Bourguiba, Tunis</p>
+      </div>
+      <div>
+        <strong>Horaires</strong>
+        <p>Mar – Dim : 12h00 – 23h00 (Fermé le lundi)</p>
+      </div>
+      <div>
+        <strong>Coordonnées</strong>
+        <p>Tél. : +216 71 234 567 • contact@darelmida.tn</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
